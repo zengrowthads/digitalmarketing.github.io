@@ -1,0 +1,79 @@
+<!DOCTYPE html><html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zen Growth - Jasa Iklan Digital</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f4f6f8;
+      color: #333;
+    }
+    header {
+      background: linear-gradient(135deg, #2563eb, #1e40af);
+      color: white;
+      padding: 50px 20px;
+      text-align: center;
+    }
+    section {
+      max-width: 900px;
+      margin: 30px auto;
+      background: white;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    }
+    h2 {
+      color: #2563eb;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    .cta {
+      text-align: center;
+      margin-top: 20px;
+    }
+    .btn {
+      background: #22c55e;
+      color: white;
+      border: none;
+      padding: 14px 24px;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      text-decoration: none;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: #777;
+    }
+  </style>
+</head>
+<body><header>
+  <img src="logo.png" alt="Zen Growth Logo" style="max-width:120px; margin-bottom:15px;" />
+  <h1>Zen Growth</h1>
+  <p>Jasa Iklan Digital untuk Meningkatkan Penjualan Bisnis Anda</p>
+</header><section>
+  <h2>Layanan Kami</h2>
+  <ul>
+    <li>Meta Ads (Facebook & Instagram)</li>
+    <li>TikTok Ads</li>
+    <li>Google Ads</li>
+  </ul>
+</section><section>
+  <h2>Kenapa Memilih Zen Growth?</h2>
+  <ul>
+    <li>Strategi iklan yang terarah</li>
+    <li>Optimasi budget iklan</li>
+    <li>Fokus pada hasil & pertumbuhan</li>
+    <li>Komunikasi cepat & transparan</li>
+  </ul>
+  <div class="cta">
+    <a class="btn" href="https://wa.me/628XXXXXXXXXX" target="_blank">Hubungi via WhatsApp</a>
+  </div>
+</section><footer>
+  <p>© 2026 Zen Growth. All rights reserved.</p>
+</footer></body>
+</html>
